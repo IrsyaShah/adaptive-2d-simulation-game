@@ -2,7 +2,7 @@
 
 ## Overview
 
-The Rethink game is a 2D simulation game designed to raise awareness of phishing threats through interactive scenarios. Built using Unity, C#, and SQLite, the game provides an adaptive learning experience that helps players identify phishing attempts and make safer decisions when interacting with digital content.
+Rethink game is a 2D simulation game designed to raise awareness of phishing threats through interactive scenarios. Built using Unity, C# and SQLite, the game provides an adaptive learning experience that helps players identify phishing attempts and make safer decisions when interacting with digital content.
 
 ## Play the Game
 
