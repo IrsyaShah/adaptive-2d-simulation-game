@@ -13,8 +13,6 @@ You can play or download Rethink through the following platforms:
 | [itch.io](https://irsyashah.itch.io/rethink) | Play and download the game |
 | [GitHub Releases](https://github.com/IrsyaShah/adaptive-2d-phishing-simulation/releases/latest) | Download the latest Windows build |
 
-**Game:** Rethink
-
 ## Objectives
 
 - Raise awareness of phishing threats and online scams.
