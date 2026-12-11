@@ -47,7 +47,7 @@ Rethink game is a 2D simulation game designed to raise awareness of phishing thr
 You can play or download Rethink through either platform:
 
 - [itch.io](https://irsyashah.itch.io/rethink) – Play and download the game.
-- [GitHub Releases](https://github.com/IrsyaShah/adaptive-2d-phishing-simulation/releases/latest) – Download the Windows build.
+- [Releases](https://github.com/IrsyaShah/adaptive-2d-phishing-simulation/releases/latest) – Download the Windows build.
 
 **Installation Steps:**
 
