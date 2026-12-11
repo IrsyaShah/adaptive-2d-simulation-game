@@ -72,4 +72,5 @@ You can play or download Rethink through either platform:
 ## Author
 
 **Muhammad Irsyaruddin Shah Bin Abdul Halim Shah**
+
 Bachelor of Information Technology (Hons.)
