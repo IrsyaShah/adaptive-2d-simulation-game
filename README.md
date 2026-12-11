@@ -110,10 +110,6 @@ You can play or download the game through the following platforms:
 
 **Muhammad Irsyaruddin Shah Bin Abdul Halim Shah**
 
-Final Year Project (FYP)
+Bachelor of Information Technology (Hons.)
 
 ---
-
-## License
-
-This project is intended for educational and academic purposes. Please contact the project owner for permission before redistributing or reusing the source code and assets.
