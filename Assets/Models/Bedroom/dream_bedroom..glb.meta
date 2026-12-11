@@ -1,0 +1,530 @@
+fileFormatVersion: 2
+guid: 7ef1ec3f5efffa2488286657d13cdcb8
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Badan_Keyboard
+    second: {fileID: 2100000, guid: c89afa70c35416145a318594e3d83ea1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Badan_Laptop
+    second: {fileID: 2100000, guid: cb6c2f5a908df4b45872e61d87c0a73e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Cotton
+    second: {fileID: 2100000, guid: cc5cf762dab6f8a41ae9efdbd84c6edc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Keycaps_Keyboard
+    second: {fileID: 2100000, guid: 0a909e1c8df742b40bd4a6952d4ba476, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Keycaps_Keyboard_L
+    second: {fileID: 2100000, guid: 56d32ad7f098c85449adcbaf23fcfb01, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Luaran_keyboard_L
+    second: {fileID: 2100000, guid: 9a5f58c0e3f791d418f1534b67b2191d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.001
+    second: {fileID: 2100000, guid: 72a4cd8502827c9438a380f7cc4bc385, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.002
+    second: {fileID: 2100000, guid: f9046f1c0eb234c4d8088c14fea6be4b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.003
+    second: {fileID: 2100000, guid: 9429c1f840e73d744a3a5886f8e7667a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.004
+    second: {fileID: 2100000, guid: 0f2cafce380d8264793d3cc44e128c7b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.006
+    second: {fileID: 2100000, guid: 1a2115fdcab9dbb4885c4da98869372c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.007
+    second: {fileID: 2100000, guid: d87fc2e7b002fed47ad0bb413962c116, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.008
+    second: {fileID: 2100000, guid: 7384484a10a776249ac9324dd02d5016, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.009
+    second: {fileID: 2100000, guid: d73479c7d9f46984fbaea66d538528e6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.010
+    second: {fileID: 2100000, guid: adf64c80f47be454b9397e49c561a73f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.011
+    second: {fileID: 2100000, guid: d051ce1e464d7a745b57a2f5b87a9d65, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.012
+    second: {fileID: 2100000, guid: 05c7bd83def24d74cb67501d950917b1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.013
+    second: {fileID: 2100000, guid: 8bfbfb05c25749e47b00d5f4b1f04425, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.014
+    second: {fileID: 2100000, guid: 770200df1d02a2e4687502ed69c80b6e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.016
+    second: {fileID: 2100000, guid: 4839095ee8d32d24398c0d85c62c7232, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.022
+    second: {fileID: 2100000, guid: 6024fa9fa82be9347a56b23e51900ea2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pintu_lemari_bawah
+    second: {fileID: 2100000, guid: 8fb58dfaf81930b45982ebf0c54007f8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: blanket
+    second: {fileID: 2100000, guid: 616ef29a546814c418a79668e97e8e19, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: board
+    second: {fileID: 2100000, guid: 20bb4da55a3e56c4fb16bee092ffa015, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: button_trackpad_1
+    second: {fileID: 2100000, guid: 7af99a5ac97d7b649ba4e9a4e55b51a9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: button_trackpad_2
+    second: {fileID: 2100000, guid: f08155d4e279df24a91c79cea3f2aa19, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: chrome_metal
+    second: {fileID: 2100000, guid: 2b0e3e8e915dba944a0f69d74a9eb2d7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: fabric
+    second: {fileID: 2100000, guid: 4a58b9b5c27729a4c9692f83f7fbef9e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: kasur
+    second: {fileID: 2100000, guid: a7e085abe609c004b83ba94ebb9da683, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: kayu_kasur
+    second: {fileID: 2100000, guid: bc862cdc9874db54296863028eea3ce9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: lampu
+    second: {fileID: 2100000, guid: 4d6e4a053d97fbd49bbabbbc5bbf7f38, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: layaar_laptop
+    second: {fileID: 2100000, guid: 9c69b881cdd9a2347bf51b0c05d66680, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: layar_monitor_1
+    second: {fileID: 2100000, guid: 0990e5c2c92f34f44a5503697feee8a8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: layar_monitor_2
+    second: {fileID: 2100000, guid: 30c8cfed786fe424ab360ae35618e9d6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: layar_monitor_laptop
+    second: {fileID: 2100000, guid: 784beb65e1190ef4ca9fdfbaf577963e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: leamri_atas_kasur
+    second: {fileID: 2100000, guid: 0609eee355da6864db8fcd1834d322b6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: lemari_bawah_meja
+    second: {fileID: 2100000, guid: 381c23e957a6da140a983e0820d3fa9a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: main_body
+    second: {fileID: 2100000, guid: 4720896f10ed7a1448ef0a31c7928a5f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: main_body.001
+    second: {fileID: 2100000, guid: 761bb720d75994047928713285d1e67d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: material_0
+    second: {fileID: 2100000, guid: 822bba590b2c2044db0ffaabd8cfc48f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: meja
+    second: {fileID: 2100000, guid: c16d02acb8cec854c8b65a13fabe89d4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: metal_painted
+    second: {fileID: 2100000, guid: 3a92051008496be4a989ec8976a7ff95, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: minum_aer
+    second: {fileID: 2100000, guid: d5eb3cbd0b728ec48af9a2f484737e5c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: monitor_2
+    second: {fileID: 2100000, guid: 2e1a6b403c561cc42ae1250e3ccd967a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mousepad
+    second: {fileID: 2100000, guid: b38906725f267434cbf9383ddbe701ab, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pintu_lemari
+    second: {fileID: 2100000, guid: d5890f09f8d2e6c478590ceec3cf7d4e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: plastic_black_rough
+    second: {fileID: 2100000, guid: 5d6a0fcf3a1f49540acb8d2fefb0faad, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: plastic_smooth
+    second: {fileID: 2100000, guid: 7955b919066ad2f44996080fd9cf8950, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: poster
+    second: {fileID: 2100000, guid: 6542f5f74851c8545a7e1ab425c9586d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: poto_1
+    second: {fileID: 2100000, guid: a8488ad17fc038c42a2ea3cad5acbbb7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: poto_1.1
+    second: {fileID: 2100000, guid: a09862bef37a89d4aa05b9a4a36d45b7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: poto_2
+    second: {fileID: 2100000, guid: 1d266fca9bccf4b4d8361815e8e78b2d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: poto_2.1
+    second: {fileID: 2100000, guid: cbbc54c88556b9d419fc8d6f7c0c214c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: poto_3
+    second: {fileID: 2100000, guid: f6a2e2e48f1254a4f86fe3e8e9a792c7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: poto_3.1
+    second: {fileID: 2100000, guid: 27108eb291b071c40bad34accfd9c7eb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: poto_4
+    second: {fileID: 2100000, guid: 45ed4c061ace47e4184e8d4f885f847a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: poto_4.1
+    second: {fileID: 2100000, guid: 8787718fbc21df541a8db8aad984777d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: saklar
+    second: {fileID: 2100000, guid: c3072f4861e298c4f9a41cacc16e9635, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: stop_kontak
+    second: {fileID: 2100000, guid: dcd6dedf165f73447a3cd339f1bd60b5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tatakan_laptop
+    second: {fileID: 2100000, guid: b865ee0cac85cc248bd409606385b437, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tempat_minum
+    second: {fileID: 2100000, guid: ceb9e7556fadc3649af78ecfb4b8d8c3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: trackpad_laptop
+    second: {fileID: 2100000, guid: 17d355a70a5a0c3448fdd0b3c4f2ccce, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: trashcan
+    second: {fileID: 2100000, guid: 6e3a57808049a3449957a4f6ca92e04c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tutup_minum
+    second: {fileID: 2100000, guid: e0a1910a49d55b242b6fc2c24d45970b, type: 2}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 804e1ce4c496647cfa3f1a1134187c71, type: 3}
+  _removeEmptyRootObjects: 1
+  _scaleFactor: 1
+  _deduplicateResources: 0
+  _deduplicatedStatistics:
+    meshCountBefore: 0
+    meshCountAfter: 0
+    textureCountBefore: 0
+    textureCountAfter: 0
+  _maximumLod: 300
+  _readWriteEnabled: 1
+  _generateColliders: 0
+  _addColliders: 0
+  _swapUvs: 0
+  _generateLightmapUVs: 0
+  _importBlendShapeNames: 1
+  _blendShapeFrameWeight:
+    _option: 0
+    _multiplier: 1
+  _importNormals: 0
+  _importTangents: 0
+  _importCamera: 2
+  _importAnimations: 2
+  _mecanimHumanoidFlip: 0
+  _nonHumanoidRootNodeName: 
+  _addAnimatorComponent: 0
+  _animationLoopTime: 1
+  _animationLoopPose: 0
+  _animationLoopSettingsPerClip: 0
+  _importMaterials: 1
+  _enableGpuInstancing: 0
+  _texturesReadWriteEnabled: 1
+  _generateMipMaps: 1
+  _useSceneNameIdentifier: 0
+  _textureCompression: -50
+  _gltfAsset: '<b>Generator: </b>Sketchfab-12.66.0
+
+    <b>Version: </b>2.0
+
+    
+
+    <b>Extras:
+    </b>
+
+'
+  optimizeGameObjects: 0
+  materials:
+  - {fileID: -2840136634868304333, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: 3423406185617621380, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: 3064879048533900926, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: -8897293993132007730, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: 8440361974806641994, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: -466775856501182156, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: -2367645159988956687, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: 6023547256750467501, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: 5672040628800223804, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: 5554287747395647106, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: 1333553543943922119, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: -2515732184726070284, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: 725804396391725484, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: -4093413098093652227, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: 6699446615349125189, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: -2813467912831258332, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: 204406787518832930, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: -2027333759456029215, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: 1995505807059816120, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: -8051768555278277552, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: 7409180324175564616, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: 7815425966401278525, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: -3989212943532495531, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: -7376571780888367298, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: -1336975354989865330, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: 2942054479068787539, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: -4285079906462051850, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: -3184098281072178123, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: -2601448121360493830, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: 2266718007004378174, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: 6197340201196105244, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: 2411805512107650623, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: 66566260117752227, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: -7225576546001175842, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: 1153909831829712232, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: 7519688407494640589, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: -7233305036193239600, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: 2363017664546637828, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: -4583188374234794694, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: -9024966676299376290, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: -9086120531308641804, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: 8566441769971618236, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: 3972651940102637443, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: 1941957327382401137, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: 6455341064201565124, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: 4874126678125670354, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: -3522955778539423533, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: -6922793697723135513, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: -2543942246875666708, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: -8274133419916619345, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: 1886820026795636259, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: 3780671244086486322, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: 637949407474519127, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: 9039872528373009744, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: 9185737683893222716, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: -3846018093981099296, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: -6478536213147159724, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: -6087771358165109452, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: 880774007180850119, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: 37108229533800926, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: -891698702081499320, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: -3159386391466907222, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: -7434773293637582920, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: -7038074206238865248, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  textures:
+  - {fileID: 6983701643236107813, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: 8022499087761476943, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: 5230624929818990856, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: -2834534249764746836, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: -409340629399409755, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: -6477806308458343453, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: 6960455510609624210, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: 150502026991701941, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: 2933329333178083999, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: -22660439024615302, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: -809988167731686972, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: 5743815331122784290, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: 7193558952320421103, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: -2275718726046256121, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: 3560622977116409970, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: -1462800502094218808, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: -8506249199374065407, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: 5857770040681355603, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: -410426166806237867, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  - {fileID: -158951856904712258, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+  hasSceneData: 1
+  hasAnimationData: 0
+  hasMaterialData: 1
+  hasTextureData: 1
+  animations: []
+  _extensions: []
+  _textures:
+  - texture: {fileID: 6983701643236107813, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+    shouldBeLinear: 0
+    shouldBeNormalMap: 0
+  - texture: {fileID: 8022499087761476943, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+    shouldBeLinear: 0
+    shouldBeNormalMap: 0
+  - texture: {fileID: 5230624929818990856, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+    shouldBeLinear: 0
+    shouldBeNormalMap: 0
+  - texture: {fileID: -2834534249764746836, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+    shouldBeLinear: 0
+    shouldBeNormalMap: 0
+  - texture: {fileID: -409340629399409755, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+    shouldBeLinear: 0
+    shouldBeNormalMap: 0
+  - texture: {fileID: -6477806308458343453, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+    shouldBeLinear: 0
+    shouldBeNormalMap: 0
+  - texture: {fileID: 6960455510609624210, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+    shouldBeLinear: 0
+    shouldBeNormalMap: 0
+  - texture: {fileID: 150502026991701941, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+    shouldBeLinear: 0
+    shouldBeNormalMap: 0
+  - texture: {fileID: 2933329333178083999, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+    shouldBeLinear: 0
+    shouldBeNormalMap: 0
+  - texture: {fileID: -22660439024615302, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+    shouldBeLinear: 0
+    shouldBeNormalMap: 0
+  - texture: {fileID: -809988167731686972, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+    shouldBeLinear: 0
+    shouldBeNormalMap: 0
+  - texture: {fileID: 5743815331122784290, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+    shouldBeLinear: 0
+    shouldBeNormalMap: 0
+  - texture: {fileID: 7193558952320421103, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+    shouldBeLinear: 1
+    shouldBeNormalMap: 0
+  - texture: {fileID: -2275718726046256121, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+    shouldBeLinear: 0
+    shouldBeNormalMap: 0
+  - texture: {fileID: 3560622977116409970, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+    shouldBeLinear: 0
+    shouldBeNormalMap: 0
+  - texture: {fileID: -1462800502094218808, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+    shouldBeLinear: 0
+    shouldBeNormalMap: 0
+  - texture: {fileID: -8506249199374065407, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+    shouldBeLinear: 0
+    shouldBeNormalMap: 0
+  - texture: {fileID: 5857770040681355603, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+    shouldBeLinear: 0
+    shouldBeNormalMap: 0
+  - texture: {fileID: -410426166806237867, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+    shouldBeLinear: 0
+    shouldBeNormalMap: 0
+  - texture: {fileID: -158951856904712258, guid: 7ef1ec3f5efffa2488286657d13cdcb8, type: 3}
+    shouldBeLinear: 0
+    shouldBeNormalMap: 0
+  _mainAssetIdentifier: main asset
+  _importPlugins: []

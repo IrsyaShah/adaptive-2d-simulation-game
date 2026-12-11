@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/SplashScene.unity
+    guid: b031d53ed783c77478bc3ba01934a854
+  - enabled: 1
+    path: Assets/Scenes/BootScene.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/LoginScene.unity
+    guid: 8f4e6620d1ecfac4590ed324f1a76829
+  - enabled: 1
+    path: Assets/Scenes/ProfileSelectScene.unity
+    guid: 580e2d450582f5b4399f8d987fe2333e
+  - enabled: 1
+    path: Assets/Scenes/MainMenuScene.unity
+    guid: 9a37e8caf61c4274789e873f9753013b
+  - enabled: 1
+    path: Assets/Scenes/DesktopScene.unity
+    guid: 4b0860f6a5f80554eb248afaa9581433
+  - enabled: 1
+    path: Assets/Scenes/Cutscene.unity
+    guid: 93e80ae512655194cabc92e98123e141
+  - enabled: 1
+    path: Assets/Scenes/Credit.unity
+    guid: b0d8ec1d6ed191140827cef02227819d
+  - enabled: 1
+    path: Assets/Scenes/Settings.unity
+    guid: 49f5d32de431bc747993e941b0fc0525
+  m_configObjects:
+    com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  m_UseUCBPForAssetBundles: 0

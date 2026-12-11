@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 774c3a11ddf26eb47801d9f16bbd7e75, type: 3}
+  m_Name: ObjectivesCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::ObjectivesCatalog
+  objectives:
+  - stableId: checklist-review
+    title: Review Your Checklist
+    message: Take a look at what's on your checklist.
+  - stableId: email-task-started
+    title: Explore Your Email
+    message: See what's waiting in your inbox.
+  - stableId: email-task-completed
+    title: Email Completed
+    message: That's everything in your inbox for now!
+  - stableId: message-task-started
+    title: Check Your Message
+    message: Have a look at your conversations.
+  - stableId: message-task-completed
+    title: Message Completed
+    message: You're all caught up with your messages!
+  - stableId: phone-call-completed
+    title: Call Completed
+    message: That conversation has come to an end!
+  - stableId: checklist-final-review
+    title: One Last Review
+    message: Your checklist is ready for another look.
