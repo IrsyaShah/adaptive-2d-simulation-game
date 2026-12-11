@@ -20,14 +20,11 @@ Rethink game is a 2D simulation game designed to raise awareness of phishing thr
 
 ## Technologies Used
 
-**Game Development**
-- Unity
-
-**Programming Language**
-- C#
-
-**Database**
-- SQLite
+| Category | Technology |
+|---|---|
+| Game Development | Unity |
+| Programming Language | C# |
+| Database | SQLite |
   
 ## Screenshots
 
