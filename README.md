@@ -1,4 +1,4 @@
-# Adaptive 2D Simulation Game for Phishing Awareness
+# Adaptive 2D Simulation Game
 
 ## Overview
 
