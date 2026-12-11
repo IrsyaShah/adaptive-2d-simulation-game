@@ -1,10 +1,8 @@
 # Adaptive 2D Simulation Game for Phishing Awareness
 
-A 2D phishing awareness simulation game developed using **Unity, C# and SQLite** to help players identify and avoid phishing threats through interactive gameplay.
-
 ## Overview
 
-**Rethink** is an adaptive 2D simulation game designed to promote phishing awareness. Players experience phishing-related scenarios and learn to recognize potential online threats through interactive gameplay.
+The Rethink game is a 2D simulation game designed to raise awareness of phishing threats through interactive scenarios. Built using Unity, C#, and SQLite, the game provides an adaptive learning experience that helps players identify phishing attempts and make safer decisions when interacting with digital content.
 
 ## Play the Game
 
