@@ -32,7 +32,7 @@ Rethink game is a 2D simulation game designed to raise awareness of phishing thr
 ![Main Menu](screenshots/main-menu.jpeg)
 
 ### Simulated Desktop
-![Simulated Desktop](screenshots/simulated-desktop.jpeg)
+![Simulated Desktop](screenshots/simulated-desktop.png)
 
 ### Adaptive Hint
 ![Adaptive Hint](screenshots/adaptive-hint.jpeg)
