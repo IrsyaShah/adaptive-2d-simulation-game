@@ -1,6 +1,6 @@
 # Adaptive 2D Simulation Game for Phishing Awareness
 
-A 2D phishing awareness simulation game developed using **Unity, C#, and SQLite** to help players identify and avoid phishing threats through interactive gameplay.
+A 2D phishing awareness simulation game developed using **Unity, C# and SQLite** to help players identify and avoid phishing threats through interactive gameplay.
 
 ## Overview
 
