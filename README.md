@@ -92,24 +92,9 @@ You can play or download the game through the following platforms:
 
 ---
 
-## Project Information
-
-| Details | Description |
-|---|---|
-| Project Type | Final Year Project (FYP) |
-| Project Title | Adaptive 2D Simulation Game for Phishing Awareness |
-| Game Title | Rethink |
-| Game Genre | 2D Simulation |
-| Platform | Windows |
-| Development Engine | Unity |
-| Programming Language | C# |
-
----
-
 ## Author
 
 **Muhammad Irsyaruddin Shah Bin Abdul Halim Shah**
-
 Bachelor of Information Technology (Hons.)
 
 ---
