@@ -4,7 +4,7 @@ Adaptive 2D Simulation Game for Phishing Awareness designed to raise awareness o
 
 ## Overview
 
-The **Adaptive 2D Simulation Game for Phishing Awareness** is a 2D simulation game developed as a Final Year Project (FYP) to promote phishing awareness. The game provides an interactive environment where players can experience phishing-related scenarios and learn to recognize potential online threats.
+The **Adaptive 2D Simulation Game for Phishing Awareness** is a 2D simulation game developed to promote phishing awareness. The game provides an interactive environment where players can experience phishing-related scenarios and learn to recognize potential online threats.
 
 The project focuses on combining simulation-based gameplay with cybersecurity awareness to provide an engaging learning experience.
 
